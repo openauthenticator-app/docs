@@ -1,6 +1,4 @@
-import { storageKey } from './common'
-import { defineEventHandler, createError } from 'h3'
-import { useStorage } from 'nitropack/runtime/internal/storage'
+import { storageKey } from '../../common'
 
 export default defineEventHandler(async (event) => {
   const params = event.context.params

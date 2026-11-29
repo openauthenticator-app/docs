@@ -163,32 +163,32 @@ const features = computed(() => {
       </div>
       <Features>
         <feature
-          emoji="🔐"
+          icon-name="heroicons:key"
           :title="t('index.features.1.title')"
           :description="markdownT('index.features.1.description')"
         />
         <feature
-          emoji="☁️"
+          icon-name="heroicons:cloud-arrow-up"
           :title="t('index.features.2.title')"
           :description="markdownT('index.features.2.description')"
         />
         <feature
-          emoji="🛡️"
+          icon-name="heroicons:shield-check"
           :title="t('index.features.3.title')"
           :description="markdownT('index.features.3.description')"
         />
         <feature
-          emoji="📱"
+          icon-name="heroicons:device-phone-mobile"
           :title="t('index.features.4.title')"
           :description="markdownT('index.features.4.description')"
         />
         <feature
-          emoji="🌍"
+          icon-name="heroicons:language"
           :title="t('index.features.5.title')"
           :description="markdownT('index.features.5.description')"
         />
         <feature
-          emoji="⚡"
+          icon-name="heroicons:bolt"
           :title="t('index.features.6.title')"
           :description="markdownT('index.features.6.description')"
         />
@@ -239,24 +239,42 @@ const features = computed(() => {
                 </p>
               </template>
             </title-with-subtitle>
-            <div class="d-flex flex-column flex-sm-row align-items-stretch gap-2">
+            <div class="d-flex flex-column flex-sm-row flex-sm-wrap align-items-stretch gap-2">
               <b-button
+                class="d-inline-flex align-items-center justify-content-center gap-2"
                 variant="primary"
                 :href="siteMeta.github"
               >
-                <icon name="bi:github" /> {{ t('index.openSource.linkButtons.github') }}
+                <icon
+                  name="bi:github"
+                  size="1.25em"
+                  aria-hidden="true"
+                />
+                {{ t('index.openSource.linkButtons.github') }}
               </b-button>
               <b-button
+                class="d-inline-flex align-items-center justify-content-center gap-2"
                 variant="secondary"
                 href="https://paypal.me/Skyost"
               >
-                ☕ {{ t('index.openSource.linkButtons.donate') }}
+                <icon
+                  name="bi:cup-hot"
+                  size="1.25em"
+                  aria-hidden="true"
+                />
+                {{ t('index.openSource.linkButtons.donate') }}
               </b-button>
               <b-button
+                class="d-inline-flex align-items-center justify-content-center gap-2"
                 variant="secondary"
                 to="/translate/"
               >
-                🌐 {{ t('index.openSource.linkButtons.translate') }}
+                <icon
+                  name="bi:translate"
+                  size="1.25em"
+                  aria-hidden="true"
+                />
+                {{ t('index.openSource.linkButtons.translate') }}
               </b-button>
             </div>
           </div>

@@ -1,6 +1,6 @@
 <script setup lang="ts">
 defineProps<{
-  emoji?: string
+  iconName: string
   title?: string
   description?: string
 }>()
@@ -12,8 +12,14 @@ defineProps<{
     sm="12"
     lg="4"
   >
-    <span class="icon p-2 mb-3">
-      {{ emoji }}
+    <span
+      class="icon mb-3"
+      aria-hidden="true"
+    >
+      <icon
+        :name="iconName"
+        size="24"
+      />
     </span>
     <h3
       v-if="title"
@@ -42,8 +48,9 @@ defineProps<{
 
     height: $size;
     width: $size;
-    text-align: center;
-    display: inline-block;
+    display: inline-grid;
+    place-items: center;
+    color: var(--bs-primary);
     background-color: $green-glow;
 
     @include rounded;

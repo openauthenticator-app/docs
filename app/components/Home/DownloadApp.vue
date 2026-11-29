@@ -1,52 +1,20 @@
 <script setup lang="ts">
+import { type OS, stores } from '~/site'
+
 withDefaults(defineProps<{
   downloadButton?: string
 }>(), {
   downloadButton: 'Download',
 })
 
-import { type OS, stores } from '~/site'
+const platforms = {
+  android: { label: 'Android', icon: 'bi:android2' },
+  darwin: { label: 'iOS / macOS', icon: 'bi:apple' },
+  windows: { label: 'Windows', icon: 'bi:windows' },
+  linux: { label: 'Linux', icon: 'bi:tux' },
+} satisfies Record<OS, { label: string, icon: string }>
 
-const currentOs = ref<OSInfo | null>(null)
-
-const availableOs = computed<OSInfo[]>(() => {
-  const result = []
-  for (const storeOs in stores) {
-    result.push(extendedStoreInfo(storeOs as OS))
-  }
-  return result
-})
-
-type OSInfo = ReturnType<typeof extendedStoreInfo>
-
-const extendedStoreInfo = (os: OS) => {
-  let target = 'Unknown'
-  let emoji = ''
-  switch (os) {
-    case 'android':
-      target = 'Android'
-      emoji = '🤖'
-      break
-    case 'darwin':
-      target = 'iOS / macOS'
-      emoji = '🍎'
-      break
-    case 'windows':
-      target = 'Windows'
-      emoji = '🪟'
-      break
-    case 'linux':
-      target = 'Linux'
-      emoji = '🐧'
-      break
-  }
-  return {
-    id: os,
-    stores: stores[os],
-    target,
-    emoji,
-  }
-}
+const currentOs = ref<OS | null>(null)
 
 onMounted(() => {
   const clientStrings: Record<OS, RegExp> = {
@@ -55,10 +23,9 @@ onMounted(() => {
     darwin: /(iPhone|iPad|iPod|Macintosh|Mac OS X|Mac OS|MacPPC|MacIntel|Mac_PowerPC)/,
     linux: /(Linux|X11(?!.*CrOS)|OpenBSD|SunOS|CrOS|QNX|UNIX|BeOS)/,
   }
-  for (const os in clientStrings) {
-    const regex = clientStrings[os as OS]
-    if (regex.test(navigator.userAgent)) {
-      currentOs.value = extendedStoreInfo(os as OS)
+  for (const os of Object.keys(clientStrings) as OS[]) {
+    if (clientStrings[os].test(navigator.userAgent)) {
+      currentOs.value = os
       break
     }
   }
@@ -77,7 +44,7 @@ onMounted(() => {
         class="d-flex flex-wrap gap-2"
       >
         <b-button
-          v-for="store in currentOs.stores"
+          v-for="store in stores[currentOs]"
           :key="`button-${store.id}`"
           variant="primary"
           :href="store.url"
@@ -107,13 +74,19 @@ onMounted(() => {
       class="mt-3 mt-lg-0 d-flex flex-column justify-content-center gap-2"
     >
       <b-button
-        v-for="os in availableOs"
-        :key="`button-${os.id}`"
-        :variant="os.id === currentOs?.id ? 'primary' : 'secondary'"
-        class="border w-100"
+        v-for="(platform, os) in platforms"
+        :key="os"
+        :variant="os === currentOs ? 'primary' : 'secondary'"
+        :aria-pressed="os === currentOs"
+        class="border w-100 d-flex align-items-center justify-content-center gap-2"
         @click="currentOs = os"
       >
-        {{ os.emoji }} {{ os.target }}
+        <icon
+          :name="platform.icon"
+          size="1.25em"
+          aria-hidden="true"
+        />
+        {{ platform.label }}
       </b-button>
     </b-col>
   </b-row>

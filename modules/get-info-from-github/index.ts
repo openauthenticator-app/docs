@@ -4,8 +4,8 @@ import { addServerHandler, createResolver, defineNuxtModule, useLogger } from '@
 import * as yaml from 'yaml'
 import { storageKey } from './common.ts'
 import path from 'path'
-import AdmZip from 'adm-zip'
 import { Octokit } from '@octokit/core'
+import { TextWriter, Uint8ArrayReader, ZipReader } from '@zip.js/zip.js'
 
 /**
  * Represents a language.
@@ -97,8 +97,6 @@ export default defineNuxtModule<ModuleOptions>({
     const resolver = createResolver(import.meta.url)
     const rootDir = nuxt.options.rootDir
     const moduleDir = resolver.resolve(rootDir, 'node_modules', `.${name}`)
-    const destinationDir = resolver.resolve(moduleDir, options.destinationDirectory)
-    fs.mkdirSync(destinationDir, { recursive: true })
     logger.info('Downloading application repository...')
     const octokit = new Octokit()
     const response = await octokit.request('GET /repos/{owner}/{repo}/zipball/{ref}', {
@@ -106,20 +104,12 @@ export default defineNuxtModule<ModuleOptions>({
       repo: options.github.repository,
       ref: 'main',
     })
-    const zip = new AdmZip(Buffer.from(response.data as Buffer))
-    const zipRootDir = zip.getEntries()[0]!.entryName
-    const parentPath = path.dirname(destinationDir)
-    if (!fs.existsSync(parentPath)) {
-      fs.mkdirSync(parentPath, { recursive: true })
-    }
-    for (const entry of ['pubspec.yaml', 'lib/i18n/']) {
-      // A previous build may have stopped after extracting this archive.
-      zip.extractEntryTo(`${zipRootDir}${entry}`, parentPath, true, true)
-    }
-    logger.success(`Done.`)
-    logger.info('Extracting application version...')
-    const appRootDir = path.join(moduleDir, zipRootDir)
-    const pubspec = yaml.parse(fs.readFileSync(resolver.resolve(appRootDir, options.pubspecPath), 'utf8'))
+    fs.mkdirSync(moduleDir, { recursive: true })
+    // Each Nuxt instance serves its own generated files, including during concurrent builds.
+    const destinationDir = fs.mkdtempSync(path.join(moduleDir, 'assets-'))
+    nuxt.hook('close', () => fs.rmSync(destinationDir, { recursive: true, force: true }))
+    const pubspecText = await readAppArchive(new Uint8Array(response.data as ArrayBuffer), options, destinationDir)
+    const pubspec = yaml.parse(pubspecText)
     let version = pubspec['version']
     if (version.includes('+')) {
       version = version.substring(0, version.indexOf('+'))
@@ -132,9 +122,7 @@ export default defineNuxtModule<ModuleOptions>({
     for (const language of options.languages) {
       languages[language.code] = language
     }
-    fs.writeFileSync(languagesFile, JSON.stringify({}), 'utf8')
-    const libI18nDir = resolver.resolve(appRootDir, options.libI18nPath)
-    const primaryLanguageDir = resolver.resolve(libI18nDir, options.primaryLanguage)
+    const primaryLanguageDir = resolver.resolve(destinationDir, options.primaryLanguage)
     const primaryLanguageFiles: Record<string, object> = {}
     let totalKeys = 0
     for (const subFileName of fs.readdirSync(primaryLanguageDir)) {
@@ -144,13 +132,11 @@ export default defineNuxtModule<ModuleOptions>({
       totalKeys += Object.keys(data).length
     }
     const languagesFileContent: Record<string, LanguageWithData> = {}
-    for (const subFileName of fs.readdirSync(libI18nDir)) {
-      const subFile = resolver.resolve(libI18nDir, subFileName)
-      if (!fs.lstatSync(subFile).isDirectory()) {
+    for (const subFileName of fs.readdirSync(destinationDir)) {
+      const languageDir = resolver.resolve(destinationDir, subFileName)
+      if (!fs.lstatSync(languageDir).isDirectory()) {
         continue
       }
-      const languageDir = resolver.resolve(destinationDir, subFileName)
-      fs.cpSync(subFile, languageDir, { recursive: true })
       let translatedKeys = 0
       const files = fs.readdirSync(languageDir)
       for (const file of files) {
@@ -205,19 +191,70 @@ export default defineNuxtModule<ModuleOptions>({
     })
     addServerHandler({
       route: `/${options.destinationDirectory}/`,
-      handler: resolver.resolve(`./handler.ts`),
+      handler: resolver.resolve(`./runtime/server/handler.ts`),
     })
     addServerHandler({
       route: `/${options.destinationDirectory}/:file`,
-      handler: resolver.resolve(`./handler.ts`),
+      handler: resolver.resolve(`./runtime/server/handler.ts`),
     })
     addServerHandler({
       route: `/${options.destinationDirectory}/:directory/:file`,
-      handler: resolver.resolve(`./handler.ts`),
+      handler: resolver.resolve(`./runtime/server/handler.ts`),
     })
-    logger.success(`Done.`)
-    logger.info(`Deleting ${appRootDir}...`)
-    fs.rmSync(appRootDir, { recursive: true })
     logger.success(`Done.`)
   },
 })
+
+/**
+ * Reads the app archive.
+ *
+ * @param data The archive data.
+ * @param options The read options.
+ * @param destinationDir The extraction directory.
+ */
+async function readAppArchive(
+  data: Uint8Array,
+  options: Pick<ModuleOptions, 'pubspecPath' | 'libI18nPath'>,
+  destinationDir: string,
+) {
+  const reader = new ZipReader(new Uint8ArrayReader(data), { strictness: 'strict', checkCrc32: true })
+  try {
+    const entries = await reader.getEntries()
+    // GitHub wraps every path in a directory named for the repository and commit.
+    const root = entries[0]?.filename.split('/')[0]
+    if (!root) {
+      throw new Error('The GitHub archive is empty.')
+    }
+    const pubspecPath = path.posix.join(root, options.pubspecPath)
+    const pubspec = entries.find(entry => entry.filename === pubspecPath)
+    if (!pubspec || pubspec.directory || pubspec.symlink) {
+      throw new Error(`Missing regular file in the GitHub archive : ${options.pubspecPath}.`)
+    }
+    const translationsPrefix = path.posix.join(root, options.libI18nPath, '/')
+    for (const entry of entries) {
+      if (!entry.filename.startsWith(translationsPrefix)) {
+        continue
+      }
+      // Only locale directories and their JSON files are published by the site.
+      const relativePath = entry.filename.slice(translationsPrefix.length)
+      const match = /^([a-z][\w-]*)\/([^/\\:]+\.json)?$/i.exec(relativePath)
+      if (!match) {
+        continue
+      }
+      if (entry.symlink) {
+        throw new Error(`Unexpected symbolic link in translations : ${relativePath}.`)
+      }
+      const languageDir = path.join(destinationDir, match[1]!)
+      fs.mkdirSync(languageDir, { recursive: true })
+      const filename = match[2]
+      if (!entry.directory && filename) {
+        const content = new Uint8Array(await entry.arrayBuffer())
+        fs.writeFileSync(path.join(languageDir, filename), content, { flag: 'wx' })
+      }
+    }
+    return await pubspec.getData(new TextWriter())
+  }
+  finally {
+    await reader.close()
+  }
+}

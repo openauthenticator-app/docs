@@ -101,6 +101,9 @@ export default defineNuxtConfig({
   icon: {
     provider: 'iconify',
     class: 'vue-icon',
+    clientBundle: {
+      scan: true,
+    },
   },
 
   linkChecker: {

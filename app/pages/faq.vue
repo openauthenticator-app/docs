@@ -11,18 +11,13 @@ watch(
   { immediate: true },
 )
 
-const emojiOfCategory = (category: Category) => {
-  switch (category) {
-    case 'security':
-      return '🔐'
-    case 'privacy':
-      return '🗄️'
-    case 'subscription':
-      return '💳'
-    case 'platforms':
-      return '🐧'
-  }
+const categoryIcons: Record<Category, string> = {
+  security: 'heroicons:shield-check',
+  privacy: 'heroicons:circle-stack',
+  subscription: 'heroicons:credit-card',
+  platforms: 'heroicons:computer-desktop',
 }
+
 const categoriesOfQuestion = (questionIndex: number): Category[] => {
   switch (questionIndex) {
     case 1:
@@ -112,13 +107,19 @@ onMounted(() => {
           />
           <div class="d-flex flex-wrap gap-2 mt-3">
             <b-button
-              v-for="category in categoriesOfQuestion(index + 1)"
+              v-for="category in question.categories"
               :key="`question-${index + 1}-category-${category}`"
               size="sm"
               variant="outline-primary"
+              class="d-inline-flex align-items-center gap-2"
               disabled
             >
-              {{ emojiOfCategory(category) }} {{ t('faq.categories.' + (category ?? 'all')) }}
+              <icon
+                :name="categoryIcons[category]"
+                size="1.25em"
+                aria-hidden="true"
+              />
+              {{ t('faq.categories.' + category) }}
             </b-button>
           </div>
         </b-accordion-item>
