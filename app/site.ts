@@ -8,7 +8,6 @@ export type OS = 'android' | 'darwin' | 'windows' | 'linux'
 
 export const siteMeta = {
   name: 'Open Authenticator',
-  description: 'Secure your online accounts with a free, open-source and lovely-crafted app.',
   url: 'https://openauthenticator.app',
   github: 'https://github.com/openauthenticator-app/openauthenticator',
 }

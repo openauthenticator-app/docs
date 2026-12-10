@@ -91,6 +91,26 @@ export default defineNuxtModule<ModuleOptions>({
         code: 'it',
         name: 'Italiano',
       },
+      {
+        code: 'pl',
+        name: 'Polski',
+      },
+      {
+        code: 'ru',
+        name: 'Русский',
+      },
+      {
+        code: 'el',
+        name: 'Ελληνικά',
+      },
+      {
+        code: 'ar',
+        name: 'العربية',
+      },
+      {
+        code: 'zh',
+        name: '中文',
+      },
     ],
   },
   setup: async (options, nuxt) => {

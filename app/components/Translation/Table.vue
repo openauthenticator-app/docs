@@ -123,6 +123,7 @@ const onUpdate = (key: string, value: string): void => {
           <client-only>
             <b-form-textarea
               :model-value="model.data[key]!.originalValue"
+              lang="en"
               disabled
               no-resize
             />
@@ -146,6 +147,8 @@ const onUpdate = (key: string, value: string): void => {
           <client-only>
             <b-form-textarea
               :model-value="model.data[key]!.translatedValue"
+              :lang="model.targetLanguage"
+              :dir="model.targetLanguage === 'ar' ? 'rtl' : 'ltr'"
               :placeholder="model.data[key]!.originalValue"
               @update:model-value="value => onUpdate(key, value?.toString() ?? '')"
             />

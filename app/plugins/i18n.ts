@@ -4,7 +4,9 @@ import en from '~/locales/en.json'
 import es from '~/locales/es.json'
 import fr from '~/locales/fr.json'
 import it from '~/locales/it.json'
+import pl from '~/locales/pl.json'
 import pt from '~/locales/pt.json'
+import ru from '~/locales/ru.json'
 
 export default defineNuxtPlugin((nuxtApp) => {
   const i18n = createI18n({
@@ -19,7 +21,9 @@ export default defineNuxtPlugin((nuxtApp) => {
       es,
       fr,
       it,
+      pl,
       pt,
+      ru,
     },
   })
 
@@ -40,4 +44,6 @@ export default defineNuxtPlugin((nuxtApp) => {
       watch(locale, newLocale => savedLocale.value = newLocale)
     })
   }
+
+  return { provide: { siteDescription: computed(() => i18n.global.t('siteDescription')) } }
 })

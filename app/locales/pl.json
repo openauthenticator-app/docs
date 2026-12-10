@@ -1,0 +1,422 @@
+{
+  "siteDescription": "Chroń swoje konta internetowe dzięki bezpłatnej, starannie zaprojektowanej aplikacji z otwartym kodem.",
+  "navbar": {
+    "index": "Strona główna",
+    "faq": "Często zadawane pytania",
+    "privacyPolicy": "Polityka prywatności",
+    "termsOfService": "Warunki korzystania z usługi",
+    "contact": "Kontakt",
+    "downloadButton": "Pobierz",
+    "toggle": "Otwórz lub zamknij menu"
+  },
+  "footer": {
+    "app": {
+      "title": "Aplikacja",
+      "index": "Strona główna",
+      "download": "Pobierz",
+      "translation": "Tłumaczenie"
+    },
+    "legal": {
+      "title": "Informacje prawne",
+      "license": "Licencja",
+      "privacyPolicy": "Polityka prywatności",
+      "termsOfService": "Warunki korzystania z usługi",
+      "contact": "Kontakt"
+    },
+    "language": "Język",
+    "tagline": "Jeszcze jeden programista"
+  },
+  "index": {
+    "main": {
+      "title": {
+        "pill": "Już dostępna",
+        "content": "Chroń swoje konta.<br>*Na serio.*"
+      },
+      "features": {
+        "1": "Bezpłatna aplikacja z otwartym kodem.",
+        "2": "Łatwo synchronizuj kody TOTP (*jednorazowe hasła oparte na czasie*).",
+        "3": "Chroń swoje dane.",
+        "4": "Korzystaj na (prawie) każdej platformie."
+      },
+      "buttons": {
+        "download": "Pobierz teraz",
+        "sourceCode": "Zobacz kod źródłowy"
+      },
+      "latestVersion": {
+        "text": "Najnowsza wersja:",
+        "changelog": "Dziennik zmian"
+      },
+      "screenshotAlt": "Ekran główny aplikacji Open Authenticator z listą kodów jednorazowych"
+    },
+    "stats": {
+      "1": "Bezpłatna i z otwartym kodem",
+      "2": "Reklam i trackerów",
+      "3": "Obsługiwane platformy",
+      "4": "Licencja typu open source"
+    },
+    "features": {
+      "title": {
+        "before": "Funkcje",
+        "content": "Wszystko, czego potrzebujesz.<br>*Nic zbędnego.*"
+      },
+      "description": "Prosta w obsłudze, niezawodna i zaprojektowana z myślą o prywatności Twoich danych. Bez kompromisów w kwestii bezpieczeństwa.",
+      "1": {
+        "title": "Standardowy format",
+        "description": "Dodawaj kody do Google, GitHuba, Discorda i tysięcy innych usług obsługujących ten standard uwierzytelniania dwuskładnikowego."
+      },
+      "2": {
+        "title": "Synchronizacja",
+        "description": "Zmieniasz telefon? Dzięki synchronizacji zachowasz dostęp do kont. Możesz też uruchomić [własny serwer](https://github.com/openauthenticator-app/backend)."
+      },
+      "3": {
+        "title": "Prywatność danych",
+        "description": "Przed wysłaniem aplikacja szyfruje dane kluczem wyprowadzonym z hasła głównego."
+      },
+      "4": {
+        "title": "Na wielu platformach",
+        "description": "Jeden projekt dla systemów Android, iOS, macOS, Windows i Linux, napisany we Flutterze."
+      },
+      "5": {
+        "title": "Tłumaczenia",
+        "description": "Aplikację tłumaczy społeczność. Dołącz do nas i pomóż udostępnić ją osobom mówiącym w Twoim języku."
+      },
+      "6": {
+        "title": "Lekka aplikacja",
+        "description": "Bez zbędnych funkcji i uprawnień. Aplikacja szybko robi dokładnie to, czego potrzebujesz."
+      }
+    },
+    "download": {
+      "title": {
+        "before": "Pobierz",
+        "content": "Na każdym urządzeniu."
+      },
+      "description": "Open Authenticator powstał we Flutterze i działa natywnie na wszystkich głównych platformach. Wybierz swoją.",
+      "button": "Pobierz"
+    },
+    "openSource": {
+      "title": {
+        "before": "Otwarty kod",
+        "content": "Projekt otwarty dla każdego."
+      },
+      "description": {
+        "1": "Kod jest publicznie dostępny na licencji GNU GPL v3. Możesz go sprawdzić, utworzyć własną wersję lub włączyć się w rozwój projektu.",
+        "2": "Chcesz pomóc? Zaproponuj zmiany na GitHubie, przygotuj tłumaczenie lub wesprzyj projekt darowizną."
+      },
+      "linkButtons": {
+        "github": "GitHub",
+        "translate": "Przetłumacz",
+        "donate": "Wesprzyj projekt"
+      },
+      "terminal": {
+        "cloning": "Klonowanie do „OpenAuthenticator”…",
+        "gettingPackages": "Uruchamianie „flutter pub get” w OpenAuthenticator…",
+        "packagesReady": "Pobrano zależności.",
+        "buildSucceeded": "Kompilacja powiodła się w 12,4 s",
+        "running": "działa na Twoim urządzeniu"
+      }
+    },
+    "getStarted": {
+      "title": {
+        "before": "Zacznij",
+        "content": "Zabezpiecz swoje konta<br>*teraz.*"
+      },
+      "description": "Bezpłatna, łatwa w obsłudze aplikacja z otwartym kodem na wiele platform. Bez reklam, śledzenia i gromadzenia danych. Pobierz Open Authenticator i zadbaj o bezpieczeństwo swoich kont.",
+      "buttons": {
+        "download": "Pobierz za darmo",
+        "contribute": "Dołącz do projektu"
+      }
+    }
+  },
+  "faq": {
+    "title": {
+      "lastUpdated": "Ostatnia aktualizacja: 6 kwietnia 2026 r",
+      "content": "Często zadawane *pytania.*"
+    },
+    "pageTitle": "Często zadawane pytania",
+    "description": "Wszystko, co musisz wiedzieć o Open Authenticator — bezpieczeństwo, prywatność i nie tylko.",
+    "questions": {
+      "1": {
+        "question": "Co powinienem zrobić, jeśli zapomnę hasła głównego?",
+        "answer": "Nie możemy odzyskać hasła głównego ani zaszyfrowanych nim danych. Kody TOTP są chronione kluczem wyprowadzonym z tego hasła za pomocą algorytmu [Argon2](https://en.wikipedia.org/wiki/Argon2). Dlatego zalecamy regularne tworzenie kopii zapasowych.\n\nPrzed każdą operacją, która może wpłynąć na dane, aplikacja proponuje wykonanie kopii. Możesz też utworzyć ją ręcznie w ustawieniach."
+      },
+      "2": {
+        "question": "Gdzie są przechowywane moje dane?",
+        "answer": "Bez synchronizacji wpisy pozostają na Twoim urządzeniu, w bazie SQLite obsługiwanej przez [Drift](https://drift.simonbinder.eu/). Klucz tajny, etykieta, wystawca i adres ikony są szyfrowane.\n\nPo włączeniu synchronizacji serwer przechowuje te pola w postaci zaszyfrowanej oraz metadane potrzebne do synchronizacji. [Kod źródłowy serwera](https://github.com/openauthenticator-app/backend) jest publiczny."
+      },
+      "3": {
+        "question": "Na czym polega plan wspierający?",
+        "answer": "Utrzymanie serwerów kosztuje, a wydatki rosną wraz z liczbą użytkowników. Rozważaliśmy trzy możliwości:\n\n1. Wyświetlać reklamy.\n2. Polegać wyłącznie na darowiznach.\n3. Poprosić użytkowników o udział w kosztach.\n\nSame darowizny nie wystarczą, a reklamy przeszkadzają w korzystaniu z aplikacji i często śledzą użytkowników. Dlatego powstał *plan wspierający*. Bezpłatnie możesz synchronizować do sześciu wpisów TOTP między wszystkimi urządzeniami. Subskrypcja znosi ten limit.\n\nMamy nadzieję, że z czasem uda się zwiększyć darmowy limit, a nawet całkiem go znieść. Lokalnie aplikacja zawsze działa bez limitu i bez reklam."
+      },
+      "4": {
+        "question": "Czy warto używać aplikacji, jeśli mój menedżer haseł obsługuje TOTP?",
+        "answer": "Tak. W razie włamania do menedżera haseł napastnik mógłby przejąć *zarówno hasła, jak i kody TOTP*. Drugi składnik uwierzytelniania przestałby wtedy spełniać swoją rolę.\n\n*Nie trzymaj wszystkich jajek w jednym koszyku!*"
+      },
+      "5": {
+        "question": "Nie mogę włączyć uwierzytelniania lokalnego w systemie Linux. Co powinienem zrobić?",
+        "answer": "Jeśli tak jest w Twoim przypadku, prawdopodobnie oznacza to, że Open Authenticator został zainstalowany poprzez Flatpak.\n\nUwierzytelnianie lokalne w systemie Linux opiera się na pliku zasad Polkit, który musi być obecny w systemie hosta w `/usr/share/polkit-1/actions`.\n\nJeśli go nie ma, możesz go zainstalować, kopiując [ten plik](https://flatpak.openauthenticator.app/app.openauthenticator.policy) do `/usr/share/polkit-1/actions`. Następnie uruchom ponownie Open Authenticator (lub swoją sesję)."
+      },
+      "6": {
+        "question": "Czy mogę uruchomić własny serwer synchronizacji?",
+        "answer": "Tak. Od wersji 2.0.0 możesz korzystać z własnego serwera. Instrukcję po angielsku znajdziesz w [repozytorium serwera na GitHubie](https://github.com/openauthenticator-app/backend)."
+      }
+    },
+    "categories": {
+      "all": "Wszystkie kategorie",
+      "security": "Bezpieczeństwo",
+      "privacy": "Prywatność",
+      "subscription": "Subskrypcja",
+      "platforms": "Platformy"
+    },
+    "questionLeft": {
+      "title": {
+        "before": "Nadal masz pytania?",
+        "content": "Jesteśmy tutaj, aby pomóc."
+      },
+      "description": "Brakuje odpowiedzi na Twoje pytanie? Napisz do nas, a postaramy się odpowiedzieć jak najszybciej.",
+      "askButton": "Zadaj swoje pytanie"
+    }
+  },
+  "privacyPolicy": {
+    "title": {
+      "lastUpdated": "Ostatnia aktualizacja: 22 kwietnia 2026 r",
+      "content": "Polityka prywatności."
+    },
+    "intro": "Niniejsza polityka prywatności dotyczy aplikacji Open Authenticator (zwanej dalej „Aplikacją”) na urządzenia mobilne, która została opracowana przez firmę Skyost (zwaną dalej „Usługodawcą”) jako usługa dostępna w ramach subskrypcji. Usługa ta jest świadczona „TAK JAK JEST”.",
+    "userProvidedInfo": {
+      "title": "Informacje dostarczone przez użytkownika",
+      "content": "Aplikacja pozyskuje informacje podawane przez Ciebie podczas pobierania, konfiguracji, rejestracji, logowania się lub korzystania z Aplikacji. Rejestracja u Usługodawcy nie jest obowiązkowa w przypadku użytku wyłącznie lokalnego. Aby móc jednak korzystać z synchronizacji, łączenia dostawców, usuwania kont i funkcji związanych z subskrypcją, musisz się zarejestrować lub zalogować. W zależności od wybranej przez Ciebie metody logowania, Usługodawca może przetwarzać Twój adres e-mail lub identyfikator zwrócony przez Twojego dostawcę uwierzytelniania (Google, Apple, GitHub lub Microsoft), a także identyfikator użytkownika backendu, powiązanych dostawców, Twój status subskrypcji i stabilny identyfikator instalacji aplikacji używany do powiązania sesji z Twoim urządzeniem. Jeśli korzystasz z logowania e-mailowego, Usługodawca przetwarza Twój adres e-mail oraz tymczasowe kody weryfikacyjne, anulacyjne i autoryzacyjne w celu dokończenia procesu logowania."
+    },
+    "automaticallyCollectedInfo": {
+      "title": "Informacje zbierane automatycznie",
+      "content": "Ponadto Aplikacja i jej backend mogą automatycznie zbierać pewne informacje, w tym między innymi typ urządzenia, z którego korzystasz, stabilny identyfikator instalacji Aplikacji wygenerowany przez Aplikację, Twój adres IP, Twój system operacyjny, wersję aplikacji, Twój agent użytkownika, nagłówki żądań potrzebne do obsługi backendu oraz informacje o sposobie, w jaki korzystasz z Aplikacji. Informacje te służą do świadczenia usługi, zabezpieczania sesji, egzekwowania limitów szybkości, utrzymywania zgodności i rozwiązywania problemów. Aplikacja i backend wysyłają również informacje diagnostyczne do prywatnej instancji GlitchTip, korzystając z protokołu raportowania błędów kompatybilnego z Sentry, gdy wystąpią błędy lub awarie. Raporty te mogą zawierać szczegóły techniczne, takie jak wersja aplikacji, wersja systemu operacyjnego, model urządzenia, komunikat o błędzie, ślad stosu, sygnatura czasowa, ostatnie działania w Aplikacji, a w przypadku błędów zaplecza, informacje o żądaniach, takie jak metoda HTTP, URL i nagłówki żądań. Twoje hasło główne i sekrety TOTP nie są celowo wysyłane w tych raportach."
+    },
+    "locationInfo": {
+      "title": "Czy Aplikacja zbiera w czasie rzeczywistym dokładne informacje o lokalizacji urządzenia?",
+      "content": "Ta Aplikacja nie zbiera dokładnych informacji o lokalizacji Twojego urządzenia. Aplikacja może żądać dostępu do kamery wyłącznie w celu skanowania kodów TOTP QR. Obrazy z kamer są przetwarzane na Twoim urządzeniu w celu skanowania i nie są celowo przesyłane do Usługodawcy. Jeśli włączysz uwierzytelnianie biometryczne lub lokalne, uwierzytelnianie będzie obsługiwane przez system operacyjny Twojego urządzenia; Aplikacja nie otrzymuje ani nie przesyła Twoich danych biometrycznych."
+    },
+    "thirdPartyAccess": {
+      "title": "Czy osoby trzecie widzą i/lub mają dostęp do informacji uzyskanych za pomocą Aplikacji?",
+      "content": "Zagregowane, zanonimizowane dane mogą być okresowo przekazywane do służb wewnętrznych w celu pomocy Usługodawcy w ulepszaniu Aplikacji i jej obsługi. Informacje diagnostyczne związane z błędami lub awariami mogą być przesyłane do prywatnej instancji GlitchTip Usługodawcy w celu monitorowania błędów i rozwiązywania problemów. Dane potrzebne do obsługi usługi mogą być przetwarzane przez dostawców infrastruktury, dostawców uwierzytelniania, RevenueCat, sklepy z aplikacjami i opcjonalne usługi wyszukiwania logo, jeśli korzystasz z odpowiednich funkcji. Usługodawca może udostępniać Twoje dane podmiotom trzecim w sposób opisany w niniejszym oświadczeniu o ochronie prywatności."
+    },
+    "thirdPartyProviders": {
+      "title": "Dostawcy zewnętrzni",
+      "content": "Należy pamiętać, że Aplikacja korzysta z usług podmiotów zewnętrznych, które posiadają własną Politykę Prywatności dotyczącą przetwarzania danych. Poniżej znajdują się linki do Polityki Prywatności zewnętrznych dostawców usług, z których korzysta Aplikacja:",
+      "list": {
+        "googlePlayServices": "[Google Play Services](https://www.google.com/policies/privacy/)",
+        "cloudflare": "[Cloudflare](https://www.cloudflare.com/privacypolicy/)",
+        "revenueCat": "[RevenueCat](https://www.revenuecat.com/privacy/)",
+        "google": "[Google](https://policies.google.com/privacy)",
+        "apple": "[Apple](https://www.apple.com/legal/privacy/en-ww/)",
+        "github": "[GitHub](https://docs.github.com/en/site-policy/privacy-policies/github-privacy-statement)",
+        "microsoft": "[Microsoft](https://www.microsoft.com/en-us/privacy/privacystatement)",
+        "logoDev": "[Logo.dev](https://www.logo.dev/legal/privacy)",
+        "brandfetch": "[Brandfetch](https://brandfetch.com/privacy)",
+        "upLead": "[UpLead](https://www.uplead.com/privacy/)",
+        "wikimedia": "[Wikimedia Foundation](https://foundation.wikimedia.org/wiki/Policy:Privacy_policy)",
+        "firebase": "[Firebase / Google](https://policies.google.com/privacy)"
+      }
+    },
+    "disclosure": {
+      "title": "Ujawnianie informacji",
+      "content": "Usługodawca może ujawnić Informacje przekazane przez Użytkownika i zbierane automatycznie:",
+      "list": {
+        "1": "zgodnie z wymogami prawa, na przykład w celu zastosowania się do wezwania do sądu lub podobnego procesu prawnego;",
+        "2": "gdy w dobrej wierze uważają, że ujawnienie informacji jest konieczne w celu ochrony ich praw, ochrony Twojego bezpieczeństwa lub bezpieczeństwa innych osób, zbadania oszustwa lub odpowiedzi na żądanie rządu;",
+        "3": "ze swoimi zaufanymi dostawcami usług, którzy pracują w ich imieniu, nie mają możliwości niezależnego wykorzystania ujawnianych im informacji i zgodzili się przestrzegać zasad określonych w niniejszym oświadczeniu o ochronie prywatności."
+      }
+    },
+    "optOut": {
+      "title": "Jakie są moje prawa do rezygnacji?",
+      "content": "Możesz łatwo zatrzymać gromadzenie informacji przez Aplikację poprzez odinstalowanie Aplikacji. Możesz skorzystać ze standardowych procesów dezinstalacji, które mogą być dostępne w ramach Twojego urządzenia mobilnego lub za pośrednictwem rynku lub sieci aplikacji mobilnych."
+    },
+    "dataRetention": {
+      "title": "Polityka przechowywania danych, zarządzanie Twoimi informacjami",
+      "content": "Usługodawca będzie przechowywać dane przekazane przez Użytkownika tak długo, jak długo będziesz korzystać z Aplikacji, a także przez rozsądny czas po tym okresie. Sesje odświeżania zaplecza są zwykle zachowywane do momentu wygaśnięcia lub odwołania. Usunięte znaczniki synchronizacji TOTP i przetworzone rekordy zdarzeń webhooka RevenueCat mogą być przechowywane przez maksymalnie 365 dni przed czyszczeniem. Nieaktywne konta niebędące współautorami, bez aktywnych sesji lub zapisanych TOTPs, mogą zostać usunięte. Jeśli usuniesz swoje konto z Aplikacji, Usługodawca usunie rekord użytkownika zaplecza, sesje zaplecza i zsynchronizowane dane TOTP kontrolowane przez Usługodawcę. Dane przechowywane przez zewnętrznych dostawców, sklepy z aplikacjami lub RevenueCat podlegają ich własnym zasadom przechowywania i zarządzania kontami. Usługodawca będzie przechowywać informacje zbierane automatycznie przez okres do 24 miesięcy, a następnie może przechowywać je zbiorczo. Jeśli chcesz, aby Usługodawca usunął Dane dostarczone przez użytkownika, które podałeś za pośrednictwem Aplikacji, prosimy o [skontaktowanie się z nimi](/contact/), a oni odpowiedzą w rozsądnym terminie. Należy pamiętać, że do prawidłowego działania Aplikacji mogą być wymagane niektóre lub wszystkie Dane Podane przez Użytkownika. Twoje hasło główne nie jest przesyłane do żadnego zdalnego serwera. **Jeśli je zapomnisz, nie możemy pomóc Ci go odzyskać.** Należy pamiętać, że chociaż staramy się zapewnić odpowiednie bezpieczeństwo przetwarzanych i utrzymywanych przez nas informacji, żaden system bezpieczeństwa nie jest w stanie zapobiec wszystkim potencjalnym naruszeniom bezpieczeństwa."
+    },
+    "children": {
+      "title": "Dzieci",
+      "content": "Usługodawca nie wykorzystuje Aplikacji do świadomego pozyskiwania danych od dzieci poniżej 13 lub sprzedawania ich dzieciom. Aplikacja nie jest skierowana do osób poniżej 13. Usługodawca nie zbiera świadomie danych osobowych od dzieci poniżej 13 roku życia."
+    },
+    "security": {
+      "title": "Bezpieczeństwo",
+      "content": "Usługodawca dba o poufność danych i stosuje fizyczne, elektroniczne oraz organizacyjne środki ochrony przetwarzanych i przechowywanych informacji. Po włączeniu synchronizacji serwer przechowuje wpisy TOTP w postaci zaszyfrowanej. Klucz tajny TOTP, etykieta, wystawca i adres URL ikony są szyfrowane za pomocą [AES-GCM](https://en.wikipedia.org/wiki/Galois/Counter_Mode), z użyciem klucza wyprowadzonego z hasła głównego i losowej soli przy użyciu [Argon2](https://en.wikipedia.org/wiki/Argon2). Część metadanych, w tym UUID wpisu, algorytm, liczba cyfr, okres ważności, czas aktualizacji i znaczniki usunięcia, może być przechowywana bez szyfrowania hasłem głównym, aby synchronizacja działała prawidłowo."
+    },
+    "changes": {
+      "title": "Zmiany",
+      "content": "Niniejsza Polityka prywatności może być okresowo aktualizowana z dowolnego powodu. O wszelkich zmianach w Polityce Prywatności Usługodawca poinformuje Cię poprzez aktualizację tej strony o nową Politykę Prywatności.",
+      "effectiveDate": "Niniejsza polityka prywatności obowiązuje od dnia 1 kwietnia 2024 r."
+    },
+    "contact": {
+      "title": "Skontaktuj się z nami",
+      "content": "Jeśli masz jakiekolwiek pytania dotyczące prywatności podczas korzystania z Aplikacji lub masz pytania dotyczące praktyk, prosimy o [skontaktuj się](/contact/) z Usługodawcą."
+    },
+    "credit": "Dziękujemy [nisrulz](https://app-privacy-policy-generator.firebaseapp.com/) za tę politykę prywatności."
+  },
+  "termsOfService": {
+    "title": {
+      "lastUpdated": "Ostatnia aktualizacja: 22 kwietnia 2026 r",
+      "content": "Warunki korzystania z usługi."
+    },
+    "intro": "Niniejsze warunki dotyczą aplikacji Open Authenticator (zwanej dalej „Aplikacją”) na urządzenia mobilne, która została stworzona przez firmę Skyost (zwaną dalej „Dostawcą usług”) jako usługa dostępna w ramach subskrypcji.",
+    "agreement": "Pobierając lub korzystając z Aplikacji, automatycznie wyrażasz zgodę na poniższe warunki oraz na [Politykę prywatności](/privacy-policy). Zdecydowanie zaleca się dokładne przeczytanie i zrozumienie niniejszych warunków przed rozpoczęciem korzystania z Aplikacji. Nieautoryzowane kopiowanie, modyfikowanie Aplikacji, jakiejkolwiek części Aplikacji lub naszych znaków towarowych jest surowo zabronione. Wszelkie próby tworzenia wersji pochodnych lub „naśladowców” są niedozwolone. Wszelkie znaki towarowe, prawa autorskie, prawa do baz danych i inne prawa własności intelektualnej związane z Aplikacją pozostają własnością Usługodawcy.",
+    "modification": "Usługodawca dokłada wszelkich starań, aby Aplikacja była jak najbardziej korzystna i wydajna. W związku z tym zastrzegają sobie prawo do modyfikowania Aplikacji lub pobierania opłat za swoje usługi w dowolnym momencie i z dowolnego powodu. Usługodawca zapewnia, że wszelkie opłaty za Aplikację lub jej usługi zostaną Państwu wyraźnie przekazane.",
+    "dataProcessing": "Aplikacja przechowuje i przetwarza dane osobowe, które przekazałeś Usługodawcy w celu świadczenia Usługi, w tym dane dotyczące konta, uwierzytelniania, synchronizacji, diagnostyki i subskrypcji zgodnie z opisem w Polityce Prywatności. Twoim obowiązkiem jest utrzymanie bezpieczeństwa swojego urządzenia i dostępu do Aplikacji. Usługodawca zdecydowanie odradza jailbreakowanie lub rootowanie telefonu, co wiąże się z usunięciem ograniczeń programowych oraz ograniczeń nałożonych przez oficjalny system operacyjny Twojego urządzenia. Takie działania mogą narazić Twój telefon na działanie złośliwego oprogramowania, wirusów, złośliwych programów, naruszyć funkcje bezpieczeństwa Twojego telefonu i mogą spowodować, że Aplikacja nie będzie działać poprawnie lub w ogóle.",
+    "thirdPartyTerms": "Należy pamiętać, że Aplikacja korzysta z usług stron trzecich, które podlegają własnym Warunkom. Poniżej znajdują się linki do Regulaminów zewnętrznych dostawców usług, z których korzysta Aplikacja:",
+    "thirdPartyTermsList": {
+      "googlePlayServices": "[Google Play Services](https://play.google.com/intl/en_us/about/play-terms/)",
+      "appleMediaServices": "[Apple Media Services](https://www.apple.com/legal/internet-services/itunes/us/terms.html)",
+      "cloudflare": "[Cloudflare](https://www.cloudflare.com/website-terms/)",
+      "revenueCat": "[RevenueCat](https://www.revenuecat.com/terms/)",
+      "google": "[Google](https://policies.google.com/terms)",
+      "apple": "[Apple](https://www.apple.com/legal/internet-services/itunes/us/terms.html)",
+      "github": "[GitHub](https://docs.github.com/en/site-policy/github-terms/github-terms-of-service)",
+      "microsoft": "[Microsoft](https://www.microsoft.com/en-US/servicesagreement)",
+      "logoDev": "[Logo.dev](https://www.logo.dev/legal/terms)",
+      "brandfetch": "[Brandfetch](https://brandfetch.com/terms)",
+      "upLead": "[UpLead](https://www.uplead.com/terms-and-conditions/)",
+      "wikimedia": "[Wikimedia Foundation](https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use)",
+      "firebase": "[Firebase / Google](https://policies.google.com/terms)"
+    },
+    "responsibility": "Należy pamiętać, że Usługodawca nie ponosi odpowiedzialności za niektóre aspekty. Niektóre funkcje Aplikacji wymagają aktywnego połączenia internetowego, które może być Wi-Fi lub zapewniane przez operatora sieci komórkowej. Usługodawca nie ponosi odpowiedzialności w przypadku, gdy Aplikacja nie działa z pełną wydajnością z powodu braku dostępu do Wi-Fi lub wyczerpania limitu danych.",
+    "charges": "Jeśli korzystasz z aplikacji poza obszarem Wi-Fi, pamiętaj, że nadal obowiązują warunki umowy Twojego operatora sieci komórkowej. W związku z tym możesz ponieść opłaty od swojego operatora komórkowego za wykorzystanie danych podczas połączenia z aplikacją lub inne opłaty na rzecz osób trzecich. Korzystając z aplikacji, akceptujesz odpowiedzialność za wszelkie tego rodzaju opłaty, w tym opłaty za transmisję danych w roamingu, jeśli korzystasz z aplikacji poza swoim terytorium (tj. regionem lub krajem) bez wyłączania transmisji danych w roamingu. Plan Contributor jest obsługiwany za pośrednictwem odpowiedniego sklepu z aplikacjami, RevenueCat lub RevenueCat Web Billing, w zależności od platformy. Subskrypcje mogą odnawiać się automatycznie i muszą być zarządzane lub anulowane za pośrednictwem platformy lub dostawcy rozliczeń, który przetworzył zakup. Zwroty kosztów, okresy próbne, odnowienia i anulowania podlegają zasadom obowiązującej platformy oraz obowiązkowym przepisom dotyczącym ochrony konsumentów. Jeśli nie jesteś płatnikiem rachunku za urządzenie, na którym korzystasz z aplikacji, zakłada się, że uzyskałeś zgodę płatnika rachunku.",
+    "battery": "Podobnie Usługodawca nie zawsze może przejąć odpowiedzialność za korzystanie przez Ciebie z aplikacji. Na przykład Twoim obowiązkiem jest upewnienie się, że Twoje urządzenie jest naładowane. Jeśli w Twoim urządzeniu rozładuje się bateria i nie będziesz mógł uzyskać dostępu do Usługi, Usługodawca nie ponosi odpowiedzialności.",
+    "termination": "Usługodawca może w pewnym momencie chcieć zaktualizować aplikację. Aplikacja jest obecnie dostępna zgodnie z wymaganiami dla systemu operacyjnego (oraz dla wszelkich dodatkowych systemów, na które zdecydują się rozszerzyć dostępność aplikacji) mogą ulec zmianie i konieczne będzie pobranie aktualizacji, jeśli chcesz dalej korzystać z aplikacji. Usługodawca nie gwarantuje, że zawsze będzie aktualizował aplikację tak, aby była dla Ciebie odpowiednia i/lub kompatybilna z konkretną wersją systemu operacyjnego zainstalowaną na Twoim urządzeniu. Jednakże wyrażasz zgodę na to, aby zawsze akceptować oferowane Ci aktualizacje aplikacji. Usługodawca może również chcieć zaprzestać dostarczania aplikacji i może zakończyć jej korzystanie w dowolnym momencie bez powiadamiania Cię o wypowiedzeniu. O ile nie poinformują Cię inaczej, po rozwiązaniu umowy (a) prawa i licencje przyznane Ci na mocy niniejszych warunków wygasną; (b) należy zaprzestać korzystania z aplikacji i (w razie potrzeby) usunąć ją ze swojego urządzenia.",
+    "legalRiskResponsibility": {
+      "title": "Ryzyko prawne i odpowiedzialność",
+      "noWarranty": {
+        "title": "Brak gwarancji",
+        "content": "Cała Treść (w tym między innymi TOTPs) jest udostępniana TAK JAK JEST, a Usługodawca nie oferuje żadnego rodzaju gwarancji ani nie oświadcza, że Treść będzie dokładna, kompletna i wolna od błędów."
+      },
+      "synchronizationSecurity": {
+        "title": "Synchronizacja i bezpieczeństwo",
+        "content": "Jeśli zdecydujesz się na synchronizację Danych między swoimi urządzeniami, potwierdzasz, że zaszyfrowane dane TOTP, metadane synchronizacji, identyfikatory kont, identyfikatory dostawców uwierzytelniania, sesje i status subskrypcji mogą być przechowywane na zapleczu Usługodawcy i u dostawców infrastruktury. Dane starszej wersji Firebase mogą być przetwarzane, jeśli skorzystasz z funkcji migracji ze starszej wersji Aplikacji. Należy pamiętać, że chociaż staramy się zapewnić odpowiednie bezpieczeństwo informacji, które przetwarzamy i utrzymujemy, żaden system bezpieczeństwa nie jest w stanie zapobiec wszystkim potencjalnym naruszeniom bezpieczeństwa. Dlatego też nie ponosimy odpowiedzialności za utratę danych, wycieki czy szkody powstałe w wyniku korzystania z aplikacji."
+      },
+      "releaseIndemnity": {
+        "title": "Zwolnienie i odszkodowanie",
+        "content": "W zakresie dozwolonym przez obowiązujące prawo wyrażasz zgodę na zwolnienie i zrzeczenie się wszelkich roszczeń i/lub odpowiedzialności wobec Usługodawcy wynikających z korzystania przez Ciebie z Aplikacji lub jakiejkolwiek subskrypcji Aplikacji. Zgadzasz się również bronić, zabezpieczać i chronić Dostawcę Usług, członków zarządu, dyrektorów, pracowników, partnerów, współautorów lub licencjodawców przed wszelkimi roszczeniami, odszkodowaniami, zobowiązaniami, stratami i zobowiązaniami (w tym między innymi honorariami adwokackimi) wynikającymi z: (i) korzystania z Aplikacji i dostępu do niej; (ii) naruszenie przez Ciebie któregokolwiek warunku niniejszych warunków użytkowania; oraz (iii) naruszenie przez Ciebie jakichkolwiek praw osób trzecich, w tym między innymi praw autorskich, praw własności lub praw do prywatności."
+      },
+      "limitationOfLiability": {
+        "title": "Ograniczenie odpowiedzialności",
+        "content": "Jak stwierdzono wcześniej, w żadnych okolicznościach, w tym w wyniku zaniedbania, Usługodawca, kadra kierownicza, dyrektorzy, pracownicy, partnerzy, współpracownicy lub licencjodawcy nie będą ponosić odpowiedzialności za jakiekolwiek bezpośrednie, pośrednie, przypadkowe, szczególne, karne lub wtórne szkody, które mogą wyniknąć z dostępu, wykorzystania lub niemożności korzystania z treści Aplikacji, w tym między innymi wykorzystania lub polegania na informacjach, przerw, błędów, wad, pomyłek, pominięć, usunięcia plików, opóźnień w operacjach lub transmisji, niedostarczenie informacji, ujawnienie komunikacji lub jakiekolwiek inne niepowodzenie w wykonaniu."
+      }
+    },
+    "changes": {
+      "title": "Zmiany niniejszego Regulaminu",
+      "content": "Usługodawca może okresowo aktualizować Regulamin. Dlatego zaleca się regularne przeglądanie tej strony pod kątem wszelkich zmian. O wszelkich zmianach Usługodawca poinformuje Cię poprzez zamieszczenie nowego Regulaminu na tej stronie.",
+      "effectiveDate": "Niniejsze warunki obowiązują od dnia 2024-04-01."
+    },
+    "contact": {
+      "title": "Skontaktuj się z nami",
+      "content": "Jeśli masz jakieś pytania lub sugestie dotyczące Warunków, nie wahaj się [skontaktować](/contact/) z Usługodawcą."
+    },
+    "credit": "Dziękujemy [nisrulz](https://app-privacy-policy-generator.firebaseapp.com/) za niniejsze warunki korzystania z usługi."
+  },
+  "contact": {
+    "title": {
+      "before": "Skontaktuj się z nami",
+      "content": "*Porozmawiajmy.*"
+    },
+    "pageTitle": "Kontakt",
+    "description": "Błędy, pomysły i propozycje zmian w Open Authenticator zgłaszaj w [repozytorium na GitHubie](https://github.com/openauthenticator-app/openauthenticator). W pozostałych sprawach, takich jak usunięcie konta lub pytania ogólne, skorzystaj z poniższego formularza.",
+    "form": {
+      "name": {
+        "label": "Twoje imię",
+        "placeholder": "Wpisz tutaj swoje imię i nazwisko"
+      },
+      "email": {
+        "label": "Twój e-mail",
+        "placeholder": "Wpisz tutaj swój adres e-mail"
+      },
+      "subject": {
+        "label": "Temat Twojej wiadomości",
+        "options": {
+          "accountDeletion": "Usunięcie konta",
+          "moreInfoNeeded": "Więcej informacji",
+          "commercial": "Współpraca komercyjna",
+          "other": "Inne"
+        }
+      },
+      "message": {
+        "label": "Treść Twojej wiadomości",
+        "placeholder": "Wpisz wiadomość"
+      },
+      "success": "Twoja prośba została wysłana pomyślnie.",
+      "error": "Nie udało się wysłać wiadomości.",
+      "send": "Wyślij"
+    }
+  },
+  "translate": {
+    "pageTitle": "Tłumaczenia",
+    "title": {
+      "before": "Dołącz do projektu",
+      "content": "Pomóż przetłumaczyć *Open Authenticator.*"
+    },
+    "goBack": "Wróć do języków",
+    "notYourLanguage": "Nie twój język?",
+    "description": "Znasz inny język? Pomóż przetłumaczyć aplikację. Wybierz język poniżej, aby zacząć. Jeśli nie ma go na liście, [napisz do nas](/contact/), a go dodamy.",
+    "languageDescription": "Tłumaczenie jest podzielone na pliki. Rozwiń wybrany plik: po lewej zobaczysz oryginał, a po prawej aktualny przekład. Gdy skończysz, wyślij tłumaczenie zielonym przyciskiem.\n\nW każdej chwili możesz zachować postęp przyciskiem *Zapisz*, a potem wrócić do pracy za pomocą przycisku *Wczytaj*.",
+    "stats": {
+      "1": "Dostępne języki",
+      "2": "Pliki",
+      "3": "Ukończone tłumaczenia",
+      "4": "W toku"
+    },
+    "accordion": {
+      "load": "Wczytaj",
+      "save": "Zapisz",
+      "submit": "Prześlij"
+    },
+    "table": {
+      "originalText": "Tekst oryginalny",
+      "translation": "Tłumaczenie"
+    },
+    "modal": {
+      "modalTitle": "Prześlij swoje tłumaczenie",
+      "title": "Dziękujemy za *wkład* w Open Authenticator!",
+      "subtitle": "Aby przesłać tłumaczenie, wykonaj poniższe czynności.",
+      "grabCode": {
+        "title": "Skopiuj kod",
+        "copyCode": "Najpierw musisz skopiować poniższy kod.",
+        "copyToClipboard": "Skopiuj do schowka",
+        "translationData": "Zawiera dane dotyczące tłumaczenia."
+      },
+      "openGithub": {
+        "title": "Otwórz GitHub",
+        "click": "Kliknij poniższy link, aby edytować bieżący plik na GitHubie.",
+        "note": "**Uwaga.** Potrzebujesz konta w serwisie GitHub. Jeśli go nie masz, najpierw [utwórz konto](https://github.com/)."
+      },
+      "fork": {
+        "title": "Utwórz własną kopię repozytorium",
+        "fork": "Kliknij **Fork this repository**.",
+        "pasteTheCode": "Następnie wklej kod skopiowany w *kroku **1***.",
+        "commit": "Kliknij **Commit changes...**, a następnie **Propose changes**."
+      },
+      "pullRequest": {
+        "title": "Zaproponuj zmiany",
+        "beforeCreate": "Kliknij **Create pull request** i wypełnij formularz.",
+        "form": {
+          "title": "Możesz umieścić coś takiego jak „`feat: Translated {file} into {language}.`”.",
+          "message": "Zostaw wiadomość ze szczegółami, co przetłumaczyłeś i co jeszcze wymaga przetłumaczenia."
+        },
+        "create": "Na koniec kliknij **Create pull request**."
+      },
+      "done": {
+        "title": "Gotowe!",
+        "message": "Twoje zgłoszenie zostanie sprawdzone i prawdopodobnie zostanie zatwierdzone, jeśli spełnia standardy jakości Open Authenticator 😎"
+      },
+      "close": "Zamknij"
+    },
+    "unsavedChanges": "Masz niezapisane zmiany. Jeśli opuścisz tę stronę, utracisz je. Czy chcesz kontynuować?",
+    "fileLoadError": "Wystąpił błąd podczas ładowania wybranego pliku.",
+    "error": "Nie udało się pobrać tłumaczeń."
+  },
+  "error": {
+    "title": {
+      "before": "Wystąpił błąd",
+      "content": "Błąd",
+      "notFound": "Nie znaleziono strony"
+    },
+    "description": "Możesz kontynuować przeglądanie, wracając do poprzedniej strony lub kierując się do [strony głównej](/).",
+    "notFound": "Jeśli coś powinno się tu znaleźć, proszę o [wysłanie wiadomości](/contact)."
+  }
+}

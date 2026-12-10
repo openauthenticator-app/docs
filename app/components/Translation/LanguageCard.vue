@@ -26,6 +26,16 @@ const flagEmoji = computed<string>(() => {
       return '🇵🇹'
     case 'es':
       return '🇪🇸'
+    case 'pl':
+      return '🇵🇱'
+    case 'ru':
+      return '🇷🇺'
+    case 'el':
+      return '🇬🇷'
+    case 'ar':
+      return '🌍'
+    case 'zh':
+      return '🌏'
     default:
       return '?'
   }

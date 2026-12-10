@@ -36,7 +36,8 @@ export const usePageHead = (pageHead?: PageHead) => {
   if (head.title !== siteMeta.name) {
     head.title = `${head.title} | ${siteMeta.name}`
   }
-  head.description ??= siteMeta.description
+  const { $siteDescription } = useNuxtApp()
+  const description = head.description ?? (() => $siteDescription.value)
   head.openGraphImage ??= `${siteMeta.url}/images/social/open-graph.png`
   head.twitterCard ??= 'summary'
   head.twitterImage ??= `${siteMeta.url}/images/social/twitter.png`
@@ -44,16 +45,16 @@ export const usePageHead = (pageHead?: PageHead) => {
   const currentAddress = `${siteMeta.url}${route.path}`
   useSeoMeta({
     title: head.title,
-    description: head.description,
+    description,
     ogTitle: head.title,
-    ogDescription: head.description,
+    ogDescription: description,
     ogType: 'website',
     ogSiteName: siteMeta.name,
     ogUrl: currentAddress,
     ogImage: head.openGraphImage,
     twitterCard: head.twitterCard,
     twitterTitle: head.title,
-    twitterDescription: head.description,
+    twitterDescription: description,
     twitterSite: '@Skyost',
     twitterCreator: '@Skyost',
     twitterImage: head.twitterImage,

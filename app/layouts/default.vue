@@ -8,7 +8,9 @@ const openGraphLocales: Record<string, string> = {
   es: 'es_ES',
   fr: 'fr_FR',
   it: 'it_IT',
+  pl: 'pl_PL',
   pt: 'pt_PT',
+  ru: 'ru_RU',
 }
 useSeoMeta({ ogLocale: () => openGraphLocales[locale.value] })
 </script>

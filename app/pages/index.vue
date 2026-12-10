@@ -9,7 +9,10 @@ import Terminal from '~/components/Home/Terminal.vue'
 import DownloadApp from '~/components/Home/DownloadApp.vue'
 import MobilePhone from '~/components/Home/MobilePhone.vue'
 
-const { te, t } = useI18n()
+const { te, t, locale } = useI18n()
+const screenshot = computed(() => ['pl', 'ru'].includes(locale.value)
+  ? `/images/screenshots/home-${locale.value}.png`
+  : '/images/screenshots/home.png')
 const markdownT = useMarkdownT()
 usePageHead()
 
@@ -115,7 +118,7 @@ const features = computed(() => {
               <mobile-phone class="fade-up-6">
                 <img
                   class="mw-100"
-                  src="/images/screenshots/home.png"
+                  :src="screenshot"
                   :alt="t('index.main.screenshotAlt')"
                 >
               </mobile-phone>
