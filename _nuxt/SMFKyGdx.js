@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{At as e,Kt as t,Mt as n,Tt as r,Ut as i,dt as a,h as o,hn as s,rn as c}from"#entry";import{h as l,n as u,t as d}from"./C-ffND7F.js";var f=n({__name:`default`,setup(n){let{locale:f}=o(),p={de:`de_DE`,en:`en_GB`,es:`es_ES`,fr:`fr_FR`,it:`it_IT`,pl:`pl_PL`,pt:`pt_PT`,ru:`ru_RU`};return a({ogLocale:()=>p[f.value]}),(n,a)=>(i(),r(l,{lang:s(f),dir:`ltr`,"data-bs-theme":`dark`},{default:c(()=>[e(u),t(n.$slots,`default`),e(d)]),_:3},8,[`lang`]))}});export{f as default};

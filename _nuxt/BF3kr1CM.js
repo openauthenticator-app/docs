@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{Dt as e,Mt as t,Ut as n,gn as r,m as i,vn as a}from"#entry";var o=Object.assign(i(t({__name:`BlurredStain`,props:{center:{type:Boolean,default:!0},size:{default:200}},setup(t){return(i,o)=>(n(),e(`div`,{class:r([`blurred-stain`,{center:t.center}]),style:a(`--size: ${t.size}px;`)},null,6))}}),[[`__scopeId`,`data-v-daa21bf0`]]),{__name:`BlurredStain`});export{o as t};
